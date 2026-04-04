@@ -1,0 +1,18 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiderWallet.Api", "SpiderWallet.Api/SpiderWallet.Api.csproj", "{12E4F111-29A9-4FDF-9EE3-25D323A0A1B8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiderWallet.Application", "SpiderWallet.Application/SpiderWallet.Application.csproj", "{4F77E96C-4E2D-4CA8-A717-C2C9D8F9C440}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiderWallet.Domain", "SpiderWallet.Domain/SpiderWallet.Domain.csproj", "{C768BEB2-C3B2-4A4F-A1B7-9DC16C2AF3C1}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SpiderWallet.Infrastructure", "SpiderWallet.Infrastructure/SpiderWallet.Infrastructure.csproj", "{4D2E8AB0-E2B2-4D39-B43D-D6C7B76D5002}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+EndGlobal
